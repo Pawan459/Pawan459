@@ -1,9 +1,8 @@
 # Pawan Yadav
 
-**Senior principal engineer · fractional CTO · founding engineer · independent contractor, 10+ years**
+**Independent Contractor · Architect · Full-stack Developer · Mentor · Public Speaker**
 
-Founders hand me the whole build. Enterprises call me when architecture, delivery and the business result have to
-change at once.
+I build software products end to end and keep them fast and reliable under real traffic, hands-on or leading the team.
 
 Clients include Amazon, Accenture, UBS, Pearson, Channel 4, Deltatre, tod.tv, ICC, NWSL and Deque Systems, and
 founders who needed one engineer to carry the whole product.
@@ -16,7 +15,7 @@ founders who needed one engineer to carry the whole product.
 | --- | --- | --- |
 | **Founding or sole engineer** | The whole product from zero to scale: frontend, APIs, data, cloud, CI/CD, security, the first hires and the handover. | The smallest release that proves the idea, live, on a pipeline a future team can inherit. |
 | **Fractional CTO** | Strategy and roadmap, design review, hiring loops, delivery and incident practice, and the technical side of fundraising. | A written technical strategy and hiring plan, and the three risks most likely to stall the next stage. |
-| **Principal or staff platform engineer** | Architecture, event-driven data, release systems, reliability and performance, changed under live traffic. | Baselines for delivery, latency, reliability and cost, then the first fixes you can roll back. |
+| **Platform engineer** | Architecture, event-driven data, release systems, reliability and performance, changed under live traffic. | Baselines for delivery, latency, reliability and cost, then the first fixes you can roll back. |
 | **AI and agent platform engineer** | MCP servers and clients, A2A workflows, retrieval, evaluation, guardrails and cost controls. | A golden dataset and an evaluation gate, and one gateway in front of every model. |
 | **Infrastructure, networking and security** | Gateways, streaming paths, multi-region AWS on Kubernetes and Terraform, identity and compliance. | A map of the edge, identity and secrets paths, and access cut to least privilege. |
 
@@ -35,7 +34,7 @@ Each row is a measured change on client work. Clients under NDA are not named he
 | Accessibility | Axe for Designers to 28,000+ designers. axe-core from 3.4 s to 1.9 s. | A 1,900-case regression suite, runtime work |
 | Live commerce | 2,000 orders a minute at 99.95% availability | Multi-AZ, predictive autoscaling, backpressure |
 | Startups | MVP live in 6 to 9 weeks, three times. Two raises closed. | Sole builder, from founder scoping to security |
-| Teams | 6 of 7 mentees promoted to staff, lead or principal | Led 12 to 18 engineers, design review for 9 teams |
+| Teams | 6 of 7 mentees promoted | Led 12 to 18 engineers, design review for 9 teams |
 
 ## Working hours
 
