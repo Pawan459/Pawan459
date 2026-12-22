@@ -18,9 +18,11 @@ Each row is a measured change on client work, set beside the field's own yardsti
 | Area | Result | Yardstick |
 | --- | --- | --- |
 | Releases | From one a month to 14 deploys a day. Lead time from 9.6 days to 5.5 hours. Change failure from 17% to 1.9%. | DORA 2024 top cluster: lead time under a day, change failure about 5% |
-| Incidents | Recovery from 92 to 19 minutes. Sev1 and Sev2 from 6 to 1 a week. Retry storms from 9 to 0. | DORA 2024 top cluster: recovery under an hour |
+| Incidents | Recovery from 92 to 19 minutes. Detection from 38 to 7 minutes. Sev1 and Sev2 from 6 to 1 a week. Retry storms from 9 to 0. | DORA 2024 top cluster: recovery under an hour |
 | Availability | 99.95% through live events at 2,000 orders a minute | At most 21.6 minutes down in a 30-day month (Google SRE table) |
+| Scale | Peak from 1,800 to 17,200 requests a second. API p95 from 1,150 to 110 ms. 350M events a day on 2 to 3 TB of Postgres. | |
 | Database | p99 from 3.2 s to 380 ms, CPU from 83% to 34%, at 2.4 times the load | |
+| Cost | Unit cost 80% lower at 3.1 times the traffic. About $300k a year saved by per-tenant cost attribution. | |
 | Money movement | Settlement errors from 0.8% to 0.003% | |
 | AI assistant | Cited answers from 61% to 94%. Cost per ticket from $0.94 to $0.21. | |
 | Enterprise trust | Security reviews from 6 weeks to 9 days. SOC 2 Type II with zero critical findings. Five deals unblocked. | Enterprise reviews commonly run 3 to 8 weeks |
@@ -34,6 +36,7 @@ Each row is a measured change on client work, set beside the field's own yardsti
 - [A monthly-release monolith made safe to ship daily](https://contra.com/p/lXZPemg2): $6.4M ARR retained, every integration partner kept working.
 - [Evaluation before scale for an LLM assistant](https://contra.com/p/UOYXNb6Q): cited answers from 61% to 94%, p95 from 6.1 s to 1.4 s.
 - [Settlement fixed at the source](https://contra.com/p/Xr6OgclX): 4.1% of runs failing, fixed as a correctness bug, launch 5 weeks early.
+- [An incident class retired](case-studies/incident-class-retired.md): Sev1 and Sev2 from 6 to 1 a week, recovery from 92 to 19 minutes, retry storms from 9 to 0.
 
 ## Ways to engage
 
@@ -61,7 +64,7 @@ Flexible hours, with full UK and EU overlap, 4 to 5 hours with US East and 2 to 
 </picture>
 
 **Stack:** TypeScript, Node.js, React and Next.js, AWS, Kubernetes, Terraform, Kafka and Kinesis, Postgres, Redis,
-MCP and A2A.
+OpenTelemetry and Datadog, MCP and A2A.
 
 **Next step:** [book 30 minutes](https://calendar.app.google/V6ydBoBRnKri65m29). On a first call I ask where a failure
 costs you money or trust today, what the next stage has to prove, and what has already been tried.
