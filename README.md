@@ -56,7 +56,7 @@ Each row is a measured change on client work, set beside the field's own yardsti
 
 ## Working hours
 
-Flexible hours, with full UK and EU overlap, 4 to 5 hours with US East and 2 to 3 hours with US West.
+**Available now for remote work.** Flexible hours, with full UK and EU overlap, 4 to 5 hours with US East and 2 to 3 hours with US West.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="timezones-dark.svg">
