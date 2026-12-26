@@ -1,5 +1,7 @@
 # Case study: an incident class retired
 
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/work-nights-phone-dark.svg"><source media="(max-width: 600px)" srcset="../assets/work-nights-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="../assets/work-nights-dark.svg"><img alt="Reliability: the team sleeps again. Night alarms in four weeks: 21 before, 2 after. Serious incidents fell from 6 a week to 1. A fault is noticed in 7 minutes and fixed in 19, not 92." src="../assets/work-nights-light.svg" width="100%"></picture>
+
 Pawan Yadav · Independent Contractor, 10+ years · Client engagement under NDA
 
 **The problem.** One slow dependency could take the rest of the platform down. Retries piled onto struggling services, Sev1 and Sev2 incidents ran at 6 a week, and an incident took 38 minutes to detect and 92 minutes to resolve.
@@ -25,4 +27,4 @@ Pawan Yadav · Independent Contractor, 10+ years · Client engagement under NDA
 
 **Where this fits.** Principal or staff platform work, site reliability and observability leadership, and fractional CTO engagements where incidents are slowing the roadmap.
 
-[Book 30 minutes](https://calendar.app.google/V6ydBoBRnKri65m29) · [All case studies](../README.md#case-studies)
+[Book 30 minutes](https://calendar.app.google/V6ydBoBRnKri65m29) · [All my work](../README.md)
