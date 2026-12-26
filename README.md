@@ -11,10 +11,12 @@ I design and build products people rely on, from the button to the database behi
 
 Independent contractor, remote, available now. **[Book 30 minutes](https://calendar.app.google/V6ydBoBRnKri65m29)** or see [LinkedIn](https://www.linkedin.com/in/pawan-yadav-freelance/).
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gh-release-dark.svg"><img alt="A bad release went out. It is already gone. Rolled back in under 90 seconds." src="assets/gh-release-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gh-payments-dark.svg"><img alt="Wrong payments per 100,000: 800 before, 3 after." src="assets/gh-payments-light.svg" width="49%"></picture>
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/gh-pair-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/gh-pair-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gh-pair-dark.svg">
+  <img alt="A bad release went out. It is already gone. Rolled back in under 90 seconds. Wrong payments per 100,000: 800 before, 3 after." src="assets/gh-pair-light.svg" width="100%">
+</picture>
 
 ## Work
 
