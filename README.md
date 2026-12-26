@@ -32,17 +32,23 @@ Press one to read the whole story.
 
 7 of 11 clients renewed, and 2 hired me again.
 
+<a href="https://calendar.app.google/V6ydBoBRnKri65m29"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/more-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/more-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/more-dark.svg"><img alt="This page is the part I can show. Fourteen projects are under NDA, in these fields: Streaming, Trading, Finance, Retail, E-commerce, CRM, A tech giant, Social media, Healthcare, Analytics, Digital assets, Group travel, Devices, Video shops. Ask about any field. I can explain how it was solved, and keep the name to myself." src="assets/more-light.svg" width="100%"></picture></a>
+
 ## Who I am to work with
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/voices-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/voices-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/voices-dark.svg"><img alt="What people say. Abhisheik Deo, Architect, senior to me: “an exceptional ability to architect intricate systems”. Sandeep Prathipati, Co-founder, my manager: “a rare combination of technical prowess and innovative thinking”. Anudeep Erukulla, Senior Software Engineer, Weave, in my team: “he makes sure we stay focused without feeling overwhelmed”." src="assets/voices-light.svg" width="100%"></picture>
 
 These are from my 13 recommendations on [LinkedIn](https://www.linkedin.com/in/pawan-yadav-freelance/).
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hours-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hours-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hours-dark.svg"><img alt="Hours we share of your working day. London and Berlin: all day. New York: 4 to 5 hours. San Francisco: 2 to 3 hours." src="assets/hours-light.svg" width="100%"></picture>
-
 ## What I use
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/tools-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img alt="One person, top to bottom. Interface: TypeScript, React, Next.js, React Native, Figma plugins, WCAG 2.2. Services: Node.js, Python, Go, GraphQL, gRPC, Kafka. Data: Postgres, Redis, Kinesis, OpenSearch, pgvector, SQL. Cloud: AWS, Kubernetes, Terraform, OpenTelemetry, Datadog, Grafana. AI: Evaluation, Retrieval, Guardrails, MCP, A2A, LangChain. Trust: OAuth2, OIDC, SOC 2, OWASP ASVS, VPAT, Audit trails." src="assets/tools-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/tools-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img alt="A few of the tools. Interface: TypeScript, React, Next.js, React Native, Figma plugins, Tailwind, Design systems, WCAG 2.2, Web Vitals, axe-core. Services: Node.js, Python, Go, GraphQL, gRPC, WebSockets, Sagas, Kafka, SQS, CQRS. Data: Postgres, Redis, Kinesis, OpenSearch, pgvector, Pinecone, Milvus, DynamoDB, MongoDB, Cassandra. Cloud: AWS, Kubernetes, Terraform, Datadog, OpenTelemetry, Prometheus, Sentry, Grafana, Argo CD, Azure. AI: Evaluation, Retrieval, Guardrails, MCP, A2A, LangChain, LlamaIndex, Bedrock, vLLM, Vertex AI. Trust: OAuth2, OIDC, SOC 2, OWASP ASVS, Vault, mTLS, KMS, VPAT, Audit trails, PII controls. And whatever your team already uses" src="assets/tools-light.svg" width="100%"></picture>
+
+## How we can work
+
+<a href="https://calendar.app.google/V6ydBoBRnKri65m29"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/fit-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/fit-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/fit-dark.svg"><img alt="Set it the way you need. Contract, full-time or part-time. Hands-on, lead or both. 20 to 40 hours a week. Start now. One problem or the whole product." src="assets/fit-light.svg" width="100%"></picture></a>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hours-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hours-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hours-dark.svg"><img alt="Hours we share of your working day. London and Berlin: all day. New York: 4 to 5 hours. San Francisco: 2 to 3 hours." src="assets/hours-light.svg" width="100%"></picture>
 
 <a href="https://calendar.app.google/V6ydBoBRnKri65m29"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-dark.svg"><img alt="Book 30 minutes" src="assets/cta-light.svg" width="230"></picture></a>
 
